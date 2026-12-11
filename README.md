@@ -96,6 +96,9 @@ Card sorting
 <img width="1280" height="853" alt="9-card sorting" src="https://github.com/user-attachments/assets/1ac867e8-4aec-4e45-a67c-d54662740041" />
 User flow
 <img width="1280" height="853" alt="11-user flow" src="https://github.com/user-attachments/assets/3f0a9d15-8a9c-4759-ba4c-3f8d2266b9a1" />
+<img width="1376" height="768" alt="10-site-map" src="https://github.com/user-attachments/assets/3da5bf36-6093-4201-827f-b04b762865dd" />
+
+https://www.figma.com/design/VullH8KSpyHqlUIRIs5s0C/%D8%AD%D8%B1%D9%81%D8%A9?node-id=134-550&t=RfXwBRoLwJ4IgTEd-1
 
 
 
